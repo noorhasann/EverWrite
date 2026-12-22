@@ -227,7 +227,7 @@ Building EverWrite helped me apply the following concepts in a working applicati
 - **Live application:** 
 - **Source repository:** https://github.com/noorhasann/14-Days-of-Flask-Challenge
 
-> **Hosting note:** The live demo is hosted on Vercel's free hosting environment. After a period of inactivity, the first request may take a little longer while the service starts up.
+> **Hosting note:** The live demo is hosted on Render's free hosting environment. After a period of inactivity, the first request may take a little longer while the service starts up.
 
 ## About the creator
 
