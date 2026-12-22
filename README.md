@@ -7,7 +7,7 @@ EverWrite is a content publishing platform built with Flask. It gives users a pl
 This project was developed as the final project of my **14 Days of Flask Challenge**. It brings together the concepts explored throughout the challenge—from routing and templates to authentication, database modelling, REST APIs, modular architecture, and deployment.
 
 <p align="center">
-  <a href=""><strong>Explore the live application →</strong></a>
+  <a href="https://everwrite-7fdk.onrender.com/signup"><strong>Explore the live application →</strong></a>
 </p>
 
 ---
@@ -133,13 +133,8 @@ The codebase is divided into `main`, `auth`, and `post` Blueprints. The `create_
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/noorhasann/14-Days-of-Flask-Challenge.git
-cd 14-Days-of-Flask-Challenge
+git clone https://github.com/noorhasann/EverWrite.git
 ```
-
-### 2. Navigate to the Day 14 application folder
-
-The project is part of the 14 Days of Flask Challenge repository. Navigate into the folder containing `run.py` and `requirements.txt` before continuing.
 
 ### 3. Create and activate a virtual environment
 
@@ -179,11 +174,11 @@ The following screenshots show the current application interface.
 
 | Home | Login |
 |---|---|
-| ![EverWrite home page](screenshots/home.png) | ![EverWrite login page](screenshots/login.png) |
+| ![EverWrite dashboard](screenshots/dashboard.png) | ![EverWrite login page](screenshots/login.png) |
 
 | Dashboard | Create a post |
 |---|---|
-| ![EverWrite dashboard](screenshots/dashboard.png) | ![EverWrite create post page](screenshots/create-post.png) |
+| ![EverWrite register page](screenshots/register.png) |
 
 ### API
 
